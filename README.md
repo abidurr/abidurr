@@ -68,7 +68,7 @@
 &nbsp;
 <a href="https://www.linkedin.com/in/abidur-rahim-803758177/" target="_blank">![LinkedIn](https://img.shields.io/badge/LinkedIn-grey?style=for-the-badge)</a>
 &nbsp;
-<a href="https://abidur.dev/AbidurRahimCV.pdf" target="_blank">![My Résume](https://img.shields.io/badge/Résume-grey?style=for-the-badge)</a>
+<a href="https://abidur.dev/AbidurRahimCV.pdf" target="_blank">![My Résumé](https://img.shields.io/badge/Résumé-grey?style=for-the-badge)</a>
 &nbsp;
 <a href="https://abidur.dev" target="_blank">![My Website](https://img.shields.io/badge/www.abidur.dev-grey?style=for-the-badge)</a>
 &nbsp;
